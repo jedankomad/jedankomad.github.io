@@ -1,5 +1,17 @@
 [
  {
+  "key": "https://letterboxd.com/pavlesap/film/deadpool-wolverine/1/|2026-12-15",
+  "title": "Deadpool & Wolverine",
+  "year": 2024,
+  "rating": 4.0,
+  "watched": "2026-12-15",
+  "rewatch": true,
+  "link": "https://letterboxd.com/pavlesap/film/deadpool-wolverine/1/",
+  "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/2/8/7/0/462870-deadpool-wolverine-0-600-0-900-crop.jpg?v=1aa778d2c6",
+  "review": "",
+  "detail": true
+ },
+ {
   "key": "https://letterboxd.com/pavlesap/film/thunderbolts/1/|2026-12-14",
   "title": "Thunderbolts*",
   "year": 2025,
@@ -21,6 +33,18 @@
   "link": "https://letterboxd.com/pavlesap/film/canine-royale/",
   "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/5/3/3/0/4/1553304-canine-royale-0-600-0-900-crop.jpg?v=eb1c036d4b",
   "review": "HBO pušta AI slop na svojoj televiziji it's so fucking over\n\nGde je 0/10 ocena?",
+  "detail": true
+ },
+ {
+  "key": "https://letterboxd.com/pavlesap/film/loki-2021/1/|2026-12-12",
+  "title": "Loki",
+  "year": 2021,
+  "rating": 5.0,
+  "watched": "2026-12-12",
+  "rewatch": true,
+  "link": "https://letterboxd.com/pavlesap/film/loki-2021/1/",
+  "poster": "https://a.ltrbxd.com/resized/film-poster/6/7/1/8/1/5/671815-loki-0-600-0-900-crop.jpg?v=f9c17cfc8d",
+  "review": "Rewatch sa sestrom prvi put gleda\n\nOng ako Doomsday disrespectuje Lokija ubicu se",
   "detail": true
  },
  {
